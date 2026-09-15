@@ -97,3 +97,7 @@ By Neal Stephenson
 Fun book, similar to "The Diamond Age" but a bit more of an adventure novel. I
 read it because I heard it had a really prescient description of the
 "metaverse" and it didn't disappoint on that front!
+
+# 2026-X Stormlight archive
+
+Read book 1 (Way of Kings), currently on book 2 (Words of Radiance)
