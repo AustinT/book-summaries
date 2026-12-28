@@ -1,5 +1,8 @@
-# Superintelligence
-## Nick Bostrom
+---
+title: "Superintelligence"
+author: "Nick Bostrom"
+date_finished: 2019-12-24
+---
 
 A very dense book of speculation about the nature of superintelligence: what forms it might take, what it might do, and under what conditions it might be developed.
 The apparent goal of the book is to convince the reader that superintelligence poses some existential risk to humanity, and that we should guide our quest towards superintelligence in a way that minimizes this risk.

@@ -1,6 +1,8 @@
-# Breakneck: China's Quest to Engineer the Future 
-
-Dan Wang
+---
+title: "Breakneck: China's Quest to Engineer the Future"
+author: "Dan Wang"
+date_finished: 2026-04-05
+---
 
 Link: <https://www.amazon.co.uk/Breakneck-Chinas-Quest-Engineer-Future/dp/0241729173>
 
@@ -28,4 +30,3 @@ giving praise and criticism to both countries. The core of the critique is:
 
 Overall it was a good book, mostly for its anecdotes. I listened on audiobook
 and quite liked it!
-

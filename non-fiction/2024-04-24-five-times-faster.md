@@ -1,6 +1,8 @@
-# Five Times Faster
-
-## By Simon Sharpe
+---
+title: "Five Times Faster"
+author: "Simon Sharpe"
+date_finished: 2024-04-24
+---
 
 To meet our climate change goals, we need to reduce carbon emissions _five
 times faster_ than we currently are (hence the title). This book is partly

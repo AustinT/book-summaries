@@ -1,6 +1,8 @@
-# The Drug Hunters
-
-By Donald Kirsch and Ogi Ogas
+---
+title: "The Drug Hunters"
+author: "Donald Kirsch and Ogi Ogas"
+date_finished: 2026-03-11
+---
 
 Link: <https://www.amazon.com/Drug-Hunters-Improbable-Discover-Medicines-ebook/dp/B01HDVCRY0/>
 
@@ -83,4 +85,3 @@ Recursion to do drug _design_ are 1) historically anomalous 2) very very
 difficult. I don't think we should be deterred, just aware of the past. Overall
 I'd highly recommend this book to anybody in pharma / drug discovery / AI for
 drug discovery.
-

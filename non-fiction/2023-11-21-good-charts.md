@@ -1,6 +1,8 @@
-# Good Charts
-
-## By Scott Berinato (editor at Harvard Business Review)
+---
+title: "Good Charts"
+author: "Scott Berinato"
+date_finished: 2023-11-21
+---
 
 A book about making good charts. My few sentence summary would be:
 

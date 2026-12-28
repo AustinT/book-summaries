@@ -1,5 +1,8 @@
-# The Bible: A Biography
-## Karen Armstrong
+---
+title: "The Bible: A Biography"
+author: "Karen Armstrong"
+date_finished: 2019-01-04
+---
 
 Link to book: https://www.goodreads.com/book/show/520771.The_Bible
 

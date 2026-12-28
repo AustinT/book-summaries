@@ -1,6 +1,8 @@
-# The Righteous Mind: Why Good People are Divided by Politics and Religion
-
-## Jonathan Haidt
+---
+title: "The Righteous Mind: Why Good People Are Divided by Politics and Religion"
+author: "Jonathan Haidt"
+date_finished: 2020-09-29
+---
 
 This book tries to explain, unsurprisingly, why good people are divided by
 politics and religion. Its central thesis is that most people's political and
@@ -41,4 +43,3 @@ mindset, which I had a lot of trouble empathizing with (especially as somebody
 skeptical of authority and doesn't believe in sanctity). Overall I felt that
 the main substance of the book was in the first 2 parts, but it's still worth
 reading.
-

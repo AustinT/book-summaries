@@ -1,4 +1,8 @@
-# Get the Job: Optimize Your Resume for the Online Job Search
+---
+title: "Get the Job: Optimize Your Resume for the Online Job Search"
+author: "Pamela Paterson"
+date_finished: 2018-12-27
+---
 
 This book was a good short summary of how to write a good resume.
 I felt that I knew some of it, but it still gave me a lot of useful information.

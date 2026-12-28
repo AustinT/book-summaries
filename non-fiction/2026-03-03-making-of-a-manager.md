@@ -1,6 +1,8 @@
-# The Making of a Manager
-
-By Julie Zhuo
+---
+title: "The Making of a Manager"
+author: "Julie Zhuo"
+date_finished: 2026-03-03
+---
 
 Link: <https://www.juliezhuo.com/book/manager.html>
 

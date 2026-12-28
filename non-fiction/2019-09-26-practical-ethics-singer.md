@@ -1,5 +1,8 @@
-# Practical Ethics
-## Peter Singer
+---
+title: "Practical Ethics"
+author: "Peter Singer"
+date_finished: 2019-09-26
+---
 
 A very interesting book that summarizes Singer's view on a variety of
 controversial topics relevant to today's society.

@@ -1,6 +1,8 @@
-# Seeing like a State
-
-## James C. Scott
+---
+title: "Seeing Like a State"
+author: "James C. Scott"
+date_finished: 2025-01-12
+---
 
 Through a series of stories and case studies, this book describes ways that
 states try to change people in them to make them more "legible", and describes

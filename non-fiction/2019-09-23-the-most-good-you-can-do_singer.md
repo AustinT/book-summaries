@@ -1,5 +1,9 @@
-# The Most Good You Can Do
-## Peter Singer
+---
+title: "The Most Good You Can Do"
+author: "Peter Singer"
+date_finished: 2019-09-23
+---
+
 Third Peter Singer book I read.
 It essentially a summary of the effective altruism movement,
 and served as a good overview of what I had read in various

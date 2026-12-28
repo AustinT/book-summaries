@@ -1,4 +1,9 @@
-# The Mythical Man-Month
+---
+title: "The Mythical Man-Month"
+author: "Frederick P. Brooks Jr."
+date_finished: 2018-07-16
+---
+
 This is a classic book among programmers: essentially it says that building software is a task that can't be parallelized very efficiently, meaning that adding more people to a project has serious diminishing returns for time completion.
 It is also the source of the humourous "Brooks's Law": _adding manpower to a late software project makes it later_. This is because it takes a long time to train new people, and it takes time for the people to communicate amongst themselves in order to ensure that they are building a coherent product.
 This is why software building is fundamentally difficult to parallelize.

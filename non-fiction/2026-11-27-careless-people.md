@@ -1,6 +1,8 @@
-# Careless people
-
-By Sarah Wynn-Williams
+---
+title: "Careless People"
+author: "Sarah Wynn-Williams"
+date_finished: 2026-11-27
+---
 
 A memoir full of anecdotes about how Facebook's leadership is, essentially,
 careless and self-interested. Things like the Myanmar genocide and the
@@ -10,4 +12,3 @@ negative societal impact was a priority, or just thought that the impact of
 connecting people could only be positive.
 
 Overall I would recommend this book to others.
-

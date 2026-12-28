@@ -1,6 +1,8 @@
-# The Elephant in the Brain: Hidden Motives in Everyday Life
-
-## Kevin Simler and Robin Hanson
+---
+title: "The Elephant in the Brain: Hidden Motives in Everyday Life"
+author: "Kevin Simler and Robin Hanson"
+date_finished: 2020-11-16
+---
 
 This book suggests that many actions in everyday life have hidden, often
 selfish motives which are both not openly acknowledged and usually not
@@ -73,4 +75,3 @@ In the second part they go over a list of scenarios with alleged hidden motives:
 
 Overall this book was interesting to read, although I think that reading
 a summary would be sufficient for most people.
-

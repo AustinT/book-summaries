@@ -1,6 +1,8 @@
-# The Book of Why
-
-## Judea Pearl
+---
+title: "The Book of Why"
+author: "Judea Pearl"
+date_finished: 2020-10-30
+---
 
 This book essentially tries to explain Judea Pearl's research into the
 mathematics of causality over the past few decades. Causality is a super

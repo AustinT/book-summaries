@@ -1,6 +1,8 @@
-# Born to Run
-
-## Christopher McDougall
+---
+title: "Born to Run"
+author: "Christopher McDougall"
+date_finished: 2021-12-04
+---
 
 This book is a long work of investigative journalism in which the author tracks
 down members of the Tarahumara Native Mexican tribe known for their

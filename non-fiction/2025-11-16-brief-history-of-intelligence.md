@@ -1,6 +1,8 @@
-# A Brief History of Intelligence
-
-By Max Bennett
+---
+title: "A Brief History of Intelligence"
+author: "Max Bennett"
+date_finished: 2025-11-16
+---
 
 Link: <https://www.goodreads.com/book/show/62050269-a-brief-history-of-intelligence>
 
@@ -21,4 +23,3 @@ of "breakthroughs":
 
 Along the way lots of analogies to AI are made. Overall nice book, I highly
 recommend!
-

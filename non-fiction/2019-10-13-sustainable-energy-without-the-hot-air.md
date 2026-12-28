@@ -1,6 +1,8 @@
-# Sustainable Energy - without the hot air
-
-## David MacKay
+---
+title: "Sustainable Energy - Without the Hot Air"
+author: "David MacKay"
+date_finished: 2019-10-13
+---
 
 A highly recommended book on sustainable energy that focuses on _doing the
 math_. A lot of talk on environmentalism is qualitative: we must _invest in

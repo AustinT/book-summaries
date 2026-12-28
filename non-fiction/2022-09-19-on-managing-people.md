@@ -1,6 +1,8 @@
-# On Managing People
-
-## Collection of essays from the Harvard Business Review
+---
+title: "On Managing People"
+author: "Harvard Business Review"
+date_finished: 2022-09-19
+---
 
 A collection of essays on management. Noteworthy takeaways on various topics:
 

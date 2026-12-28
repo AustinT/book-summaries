@@ -1,6 +1,8 @@
-# You can just do things
-
-By Cate Hall (with Sasha Chapin)
+---
+title: "You Can Just Do Things"
+author: "Cate Hall (with Sasha Chapin)"
+date_finished: 2026-11-12
+---
 
 Basically like the title says: you can just do things, without needing other
 people to give you permission or endorse your plan. Most of the book is
@@ -39,4 +41,3 @@ Some memorable takeaways for me:
 
 Overall I would recommend this book: it was fun to listen to (on audiobook) and
 contained a lot of thought-provoking advice, most of which I agreed with.
-

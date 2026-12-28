@@ -1,5 +1,8 @@
-# The Better Angels of Our Nature
-## Steven Pinker
+---
+title: "The Better Angels of Our Nature"
+author: "Steven Pinker"
+date_finished: 2019-08-27
+---
 
 Link to book: https://www.amazon.com/Better-Angels-Our-Nature-Violence/dp/0143122010
 

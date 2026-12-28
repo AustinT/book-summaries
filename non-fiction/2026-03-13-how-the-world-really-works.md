@@ -1,6 +1,8 @@
-# How the world really works
-
-Vaclav Smil
+---
+title: "How the World Really Works"
+author: "Vaclav Smil"
+date_finished: 2026-03-13
+---
 
 Link: <https://www.amazon.co.uk/How-World-Really-Works-Scientists/dp/0241454395>
 

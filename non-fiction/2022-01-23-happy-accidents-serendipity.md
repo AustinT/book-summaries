@@ -1,6 +1,8 @@
-# Happy Accidents: Serendipity in Modern Medical Breakthroughs
-
-## Morton A Meyers
+---
+title: "Happy Accidents: Serendipity in Modern Medical Breakthroughs"
+author: "Morton A Meyers"
+date_finished: 2022-01-23
+---
 
 This book tells a series of stories about the discovery of many important
 medical technologies: antibiotics, antidepressants, the cause of stomach

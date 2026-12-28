@@ -1,5 +1,9 @@
-# Marx: A Very Short Introduction
-## Peter Singer
+---
+title: "Marx: A Very Short Introduction"
+author: "Peter Singer"
+date_finished: 2019-09-16
+---
+
 Second Peter Singer book I read.
 Good substitute for reading Marx himself I reckon,
 whose writings seem quite long and abstruse.

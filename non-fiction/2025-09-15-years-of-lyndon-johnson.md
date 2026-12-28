@@ -1,6 +1,8 @@
-# The Years of Lyndon Johnson
-
-By Robert Caro
+---
+title: "The Years of Lyndon Johnson"
+author: "Robert Caro"
+date_finished: 2025-09-15
+---
 
 This is actually a 4 book series, with a fifth book hopefully coming out in the
 next few years. Overall it was ~3000 pages. I listed to it on audiobook during
@@ -76,4 +78,3 @@ final book when it comes out.
 On a different note, the writing itself is superb. Caro is able to take a
 subject which is naturally very dry and actually make it very entertaining,
 which is very impressive!
-

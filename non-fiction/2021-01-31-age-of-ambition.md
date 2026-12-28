@@ -1,6 +1,8 @@
-# Age of Ambition: Chasing Fortune, Truth, and Faith in the New China
-
-## Evan Osnos
+---
+title: "Age of Ambition: Chasing Fortune, Truth, and Faith in the New China"
+author: "Evan Osnos"
+date_finished: 2021-01-31
+---
 
 This book is an eclectic mixture of stories from the 2000s in China: a period
 of great change and progress in the country, with a generally critical

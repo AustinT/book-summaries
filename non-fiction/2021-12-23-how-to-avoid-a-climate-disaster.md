@@ -1,6 +1,8 @@
-# How to Avoid a Climate Disaster
-
-## Bill Gates
+---
+title: "How to Avoid a Climate Disaster"
+author: "Bill Gates"
+date_finished: 2021-12-23
+---
 
 This book is Bill Gates' attempt to summarize what he thinks we need to do to
 avoid a climate disaster. The book largely follows the biggest sources of

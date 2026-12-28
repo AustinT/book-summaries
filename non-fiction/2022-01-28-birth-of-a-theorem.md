@@ -1,6 +1,8 @@
-# Birth of a Theorem: a mathematical adventure
-
-## Cédric Villani
+---
+title: "Birth of a Theorem: A Mathematical Adventure"
+author: "Cédric Villani"
+date_finished: 2022-01-28
+---
 
 An autobiography of Cédric Villani, who won the Fields Medal in 2010 for his
 work on Landau damping. The book primarily focuses on his life in the period

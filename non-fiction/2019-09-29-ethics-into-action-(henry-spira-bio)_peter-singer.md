@@ -1,5 +1,9 @@
-# Ethics Into Action
-## Peter Singer
+---
+title: "Ethics into Action"
+author: "Peter Singer"
+date_finished: 2019-09-29
+---
+
 Essentially a biography of Henry Spira (an influential animal rights activist in the US),
 who got a lot of tangible victories for the cause of animal rights without having a huge
 organization backing him, or even that much funding.

@@ -1,6 +1,8 @@
-# Skunk works
-
-By Ben R. Rich and Leo Janos
+---
+title: "Skunk Works"
+author: "Ben R. Rich and Leo Janos"
+date_finished: 2026-12-21
+---
 
 Link: <https://www.goodreads.com/book/show/101438.Skunk_Works>
 
@@ -16,4 +18,3 @@ high-performing teams.
 - Don't be afraid of aiming for an ambitious deadline.
 - Work hard to keep a core team of talented people around. That's what
   motivates talented people to stay.
-

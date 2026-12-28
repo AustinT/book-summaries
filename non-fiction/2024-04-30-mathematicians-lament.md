@@ -1,6 +1,8 @@
-# A Mathematician's Lament
-
-## By Paul Lockhart
+---
+title: "A Mathematician's Lament"
+author: "Paul Lockhart"
+date_finished: 2024-04-30
+---
 
 This is a short book which argues that mathematics should be about the process
 of reasoning and understanding things, rather than memorizing formulas and

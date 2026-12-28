@@ -1,6 +1,8 @@
-# Guns, Germs and Steel
-
-## Jared Diamond
+---
+title: "Guns, Germs and Steel"
+author: "Jared Diamond"
+date_finished: 2020-09-01
+---
 
 This book tries to answer the question "why some human societies developed
 differently than others" (for example, ancient China vs ancient Australia, or
@@ -12,4 +14,3 @@ information about how early humans expanded, with a special focus on Polynesia,
 which I found very interesting.
 
 Overall this is a book that I'd highly recommend!
-
