@@ -251,7 +251,7 @@ In effect, it is priceless.
 
 Nature can be viewed in the same way.
 
-# Additional note on utilitarianism
+## Additional note on utilitarianism
 The book introduced me to the idea that utilitarianism doesn't
 need to involve constant calculations of one's actions,
 but can instead by divided into an _intutive_ part

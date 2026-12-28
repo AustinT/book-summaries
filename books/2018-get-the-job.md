@@ -20,4 +20,4 @@ Important points were:
 
 It also includes guides on how to structure a resume to address career gaps, career changes, etc.
 
-Link to book: https://www.amazon.com/Get-Job-Optimize-Resume-Online/dp/1489524983
+Link: <https://www.amazon.com/Get-Job-Optimize-Resume-Online/dp/1489524983>

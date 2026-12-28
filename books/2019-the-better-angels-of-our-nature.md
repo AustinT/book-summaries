@@ -5,7 +5,7 @@ date_finished: 2019-08-27
 category: non-fiction
 ---
 
-Link to book: https://www.amazon.com/Better-Angels-Our-Nature-Violence/dp/0143122010
+Link: <https://www.amazon.com/Better-Angels-Our-Nature-Violence/dp/0143122010>
 
 Overall a fairly good book, in 1 sentence it argues that violence has declined overall,
 going against the popular opinion that _the world is a more dangerous place now_
